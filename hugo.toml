@@ -1,10 +1,13 @@
-﻿baseURL = "https://patrickkwakye.github.io/"
+﻿baseURL = "\https://patrickkwakye.github.io/"
 languageCode = "en-us"
 title = "Patrick Kwakye | IT & Cybersecurity"
 theme = "PaperMod"
 
 [markup.goldmark.renderer]
   unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 [params]
   defaultTheme = "auto"
@@ -19,11 +22,11 @@ theme = "PaperMod"
 
   [[params.socialIcons]]
     name = "linkedin"
-    url = "https://linkedin.comin/patrickkwakye"
+    url = "\https://linkedin.comin/patrickkwakye"
 
   [[params.socialIcons]]
     name = "github"
-    url = "https://github.compatrickkwakye"
+    url = "\https://github.compatrickkwakye"
 
   [[params.socialIcons]]
     name = "email"
@@ -40,6 +43,11 @@ theme = "PaperMod"
     name = "Projects"
     url = "/projects/"
     weight = 20
+  [[menu.main]]
+    identifier = "search"
+    name = "Search"
+    url = "/search/"
+    weight = 25
   [[menu.main]]
     identifier = "about"
     name = "About"
