@@ -1,94 +1,41 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-  <channel>
-    <title>Patrick Kwakye | IT &amp; Cybersecurity</title>
-    <link>http://localhost:1313/</link>
-    <description>Recent content on Patrick Kwakye | IT &amp; Cybersecurity</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:30:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>My 15-Second Windows Security &amp; Health Triage Script (PowerShell)</title>
-      <link>http://localhost:1313/posts/windows-security-triage-powershell/</link>
-      <pubDate>Sat, 05 Dec 2026 13:30:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/windows-security-triage-powershell/</guid>
-      <description>A lightweight PowerShell diagnostic and security triage script for IT Support and Blue Team engineers to audit local admins, Defender status, open ports, and patches in 15 seconds.</description>
-    </item>
-    <item>
-      <title>Securing Small Business Workgroups: Flaws, Gaps, and Hands-On Hardening</title>
-      <link>http://localhost:1313/posts/securing-smb-workgroups/</link>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/securing-smb-workgroups/</guid>
-      <description>An IT Support and Cybersecurity breakdown of why Windows Workgroups expose small businesses to ransomware and lateral movement—plus practical PowerShell and network hardening steps.</description>
-    </item>
-    <item>
-      <title>Modern Mobile Money (MoMo) Attacks in Ghana: Civilian Defenses &amp; Telco Responsibilities</title>
-      <link>http://localhost:1313/posts/modern-momo-attacks-ghana/</link>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/modern-momo-attacks-ghana/</guid>
-      <description>An analysis of evolving Mobile Money fraud vectors in Ghana—from SIM swaps and USSD call-forwarding exploits to regulatory and telco security responsibilities.</description>
-    </item>
-    <item>
-      <title>About Me</title>
-      <link>http://localhost:1313/about/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/about/</guid>
-      <description>&lt;p&gt;Hi, I’m &lt;strong&gt;Patrick Kwakye&lt;/strong&gt;.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Patrick Kwakye | IT &amp; Cybersecurity</title><link>https://patrickkwakye.github.io/</link><description>Recent content on Patrick Kwakye | IT &amp; Cybersecurity</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 05 Dec 2026 14:50:00 +0000</lastBuildDate><atom:link href="https://patrickkwakye.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Hunting Windows Brute-Force &amp; Password Spraying Attacks with PowerShell (Event ID 4625)</title><link>https://patrickkwakye.github.io/posts/hunting-brute-force-attacks-powershell/</link><pubDate>Sat, 05 Dec 2026 14:50:00 +0000</pubDate><guid>https://patrickkwakye.github.io/posts/hunting-brute-force-attacks-powershell/</guid><description>A practical Blue Team and IT Support guide to parsing Windows Security Event ID 4625, decoding Logon Types, and detecting automated brute-force bursts using PowerShell.</description></item><item><title>The Rise of Autonomous Cyber Warfare: How ARTEX AI Is Reshaping Global Cybersecurity</title><link>https://patrickkwakye.github.io/posts/autonomous-cyber-warfare-artex-ai/</link><pubDate>Sat, 05 Dec 2026 14:40:00 +0000</pubDate><guid>https://patrickkwakye.github.io/posts/autonomous-cyber-warfare-artex-ai/</guid><description>An analysis of ARTEX AI—how open-source penetration testing agents were weaponized for machine-speed global attacks across six continents, and how defenders can fight back.</description></item><item><title>SOP: Deploy a Hugo Blog to GitHub Pages on Windows (ASD-STE100 Format)</title><link>https://patrickkwakye.github.io/posts/deploy-hugo-github-pages-asd-ste100/</link><pubDate>Sat, 05 Dec 2026 14:15:00 +0000</pubDate><guid>https://patrickkwakye.github.io/posts/deploy-hugo-github-pages-asd-ste100/</guid><description>A novice-friendly, step-by-step deployment procedure written in ASD-STE100 Simplified Technical English for installing Hugo and publishing a static site to GitHub Pages on Windows.</description></item><item><title>My 15-Second Windows Security &amp; Health Triage Script (PowerShell)</title><link>https://patrickkwakye.github.io/posts/windows-security-triage-powershell/</link><pubDate>Sat, 05 Dec 2026 13:30:00 +0000</pubDate><guid>https://patrickkwakye.github.io/posts/windows-security-triage-powershell/</guid><description>A lightweight PowerShell diagnostic and security triage script for IT Support and Blue Team engineers to audit local admins, Defender status, open ports, and patches in 15 seconds.</description></item><item><title>Securing Small Business Workgroups: Flaws, Gaps, and Hands-On Hardening</title><link>https://patrickkwakye.github.io/posts/securing-smb-workgroups/</link><pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate><guid>https://patrickkwakye.github.io/posts/securing-smb-workgroups/</guid><description>An IT Support and Cybersecurity breakdown of why Windows Workgroups expose small businesses to ransomware and lateral movement—plus practical PowerShell and network hardening steps.</description></item><item><title>Modern Mobile Money (MoMo) Attacks in Ghana: Civilian Defenses &amp; Telco Responsibilities</title><link>https://patrickkwakye.github.io/posts/modern-momo-attacks-ghana/</link><pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate><guid>https://patrickkwakye.github.io/posts/modern-momo-attacks-ghana/</guid><description>An analysis of evolving Mobile Money fraud vectors in Ghana—from SIM swaps and USSD call-forwarding exploits to regulatory and telco security responsibilities.</description></item><item><title>About Me</title><link>https://patrickkwakye.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://patrickkwakye.github.io/about/</guid><description>&lt;p&gt;Hi, I’m &lt;strong&gt;Patrick Kwakye&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;I am an IT Support Specialist and Cybersecurity practitioner based in Kumasi, Ghana, focused on securing systems, hardening networks, and solving complex technical problems.&lt;/p&gt;
 &lt;p&gt;Working on the front lines of IT Support gave me a practical, real-world view of how technology fails—and how attackers exploit everyday misconfigurations. Today, I use that foundation to build resilient environments, monitor threats, and help organizations strengthen their security posture.&lt;/p&gt;
-&lt;h3 id=&#34;what-i-write-about&#34;&gt;What I Write About&lt;/h3&gt;
+&lt;h3 id="what-i-write-about"&gt;What I Write About&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Systems Hardening &amp;amp; Identity:&lt;/strong&gt; Securing Windows/Linux endpoints, Active Directory/Entra ID, and access controls.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Security Labs &amp;amp; Detection:&lt;/strong&gt; Building home labs with SIEM tools, firewalls, and log analysis.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Practical IT Operations:&lt;/strong&gt; Troubleshooting guides and security checklists for growing businesses.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;work-with-me&#34;&gt;Work With Me&lt;/h3&gt;
+&lt;h3 id="work-with-me"&gt;Work With Me&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Hiring Managers:&lt;/strong&gt; Open to roles in Cybersecurity Operations (SOC), Systems Administration, and Technical Support Engineering.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Small Businesses:&lt;/strong&gt; Need help auditing your office network or training staff against phishing? Reach out via my &lt;a href=&#34;http://localhost:1313/contact/&#34;&gt;Contact Page&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Contact &amp; Consulting</title>
-      <link>http://localhost:1313/contact/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/contact/</guid>
-      <description>&lt;p&gt;Whether you are a &lt;strong&gt;hiring manager&lt;/strong&gt; looking for a dedicated IT &amp;amp; Cybersecurity professional, or a &lt;strong&gt;business owner&lt;/strong&gt; looking to secure your office systems, I would love to hear from you.&lt;/p&gt;
+&lt;li&gt;&lt;strong&gt;Small Businesses:&lt;/strong&gt; Need help auditing your office network or training staff against phishing? Reach out via my &lt;a href="https://patrickkwakye.github.io/contact/"&gt;Contact Page&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Contact &amp; Consulting</title><link>https://patrickkwakye.github.io/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://patrickkwakye.github.io/contact/</guid><description>&lt;p&gt;Whether you are a &lt;strong&gt;hiring manager&lt;/strong&gt; looking for a dedicated IT &amp;amp; Cybersecurity professional, or a &lt;strong&gt;business owner&lt;/strong&gt; looking to secure your office systems, I would love to hear from you.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Full-Time &amp;amp; Contract Roles:&lt;/strong&gt; Open to &lt;strong&gt;SOC Analyst&lt;/strong&gt;, &lt;strong&gt;Systems &amp;amp; Network Administration&lt;/strong&gt;, and &lt;strong&gt;Technical Support Engineering&lt;/strong&gt; roles (Ghana / Hybrid / Remote).&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Small Business Security Audits:&lt;/strong&gt; Office Wi-Fi segmentation, Workgroup &amp;amp; endpoint hardening, backup planning, and staff phishing/MoMo fraud awareness.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;reach-out-directly&#34;&gt;Reach Out Directly&lt;/h3&gt;
+&lt;h3 id="reach-out-directly"&gt;Reach Out Directly&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;LinkedIn:&lt;/strong&gt; &lt;a href=&#34;https://linkedin.com&#34;&gt;https://linkedin.com&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;GitHub:&lt;/strong&gt; &lt;a href=&#34;https://github.com&#34;&gt;https://github.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LinkedIn:&lt;/strong&gt; &lt;a href="https://linkedin.com"&gt;https://linkedin.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub:&lt;/strong&gt; &lt;a href="https://github.com"&gt;https://github.com&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Kumasi, Ghana (Available globally for remote roles)&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Projects &amp; Security Labs</title>
-      <link>http://localhost:1313/projects/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/</guid>
-      <description>&lt;h3 id=&#34;1-small-business-workgroup-hardening--mikrotik-segmentation&#34;&gt;1. Small Business Workgroup Hardening &amp;amp; MikroTik Segmentation&lt;/h3&gt;
+&lt;/ul&gt;</description></item><item><title>Projects &amp; Security Labs</title><link>https://patrickkwakye.github.io/projects/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://patrickkwakye.github.io/projects/</guid><description>&lt;h3 id="1-small-business-workgroup-hardening--mikrotik-segmentation"&gt;1. Small Business Workgroup Hardening &amp;amp; MikroTik Segmentation&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Windows Endpoint Security, PowerShell Automation, Network Segmentation&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Overview:&lt;/strong&gt; Designed a repeatable security baseline for 5–15 seat small business Workgroups using PowerShell least-privilege scripts, SMB signing, and MikroTik VLAN firewall rules.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Read the Write-Up:&lt;/strong&gt; &lt;a href=&#34;http://localhost:1313/posts/securing-smb-workgroups/&#34;&gt;Securing Small Business Workgroups&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Read the Write-Up:&lt;/strong&gt; &lt;a href="https://patrickkwakye.github.io/posts/securing-smb-workgroups/"&gt;Securing Small Business Workgroups&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;2-automated-windows-security--health-triage-script-invoke-endpointtriageps1&#34;&gt;2. Automated Windows Security &amp;amp; Health Triage Script (Invoke-EndpointTriage.ps1)&lt;/h3&gt;
+&lt;h3 id="2-automated-windows-security--health-triage-script-invoke-endpointtriageps1"&gt;2. Automated Windows Security &amp;amp; Health Triage Script (Invoke-EndpointTriage.ps1)&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; IT Operations, Incident Triage, PowerShell Scripting&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Overview:&lt;/strong&gt; Lightweight, zero-dependency PowerShell diagnostic tool auditing local Administrators membership, Windows Defender status, firewall profiles, BitLocker encryption, listening TCP ports, and recent patches in under 15 seconds.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Source Code:&lt;/strong&gt; &lt;a href=&#34;https://github.compatrickkwakye/Windows-Endpoint-Triage&#34;&gt;View on GitHub (https://github.compatrickkwakye/Windows-Endpoint-Triage)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Read the Write-Up:&lt;/strong&gt; &lt;a href=&#34;http://localhost:1313/posts/windows-security-triage-powershell/&#34;&gt;My 15-Second Windows Security &amp;amp; Health Triage Script&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Source Code:&lt;/strong&gt; &lt;a href="https://github.compatrickkwakye/Windows-Endpoint-Triage"&gt;View on GitHub (https://github.compatrickkwakye/Windows-Endpoint-Triage)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Read the Write-Up:&lt;/strong&gt; &lt;a href="https://patrickkwakye.github.io/posts/windows-security-triage-powershell/"&gt;My 15-Second Windows Security &amp;amp; Health Triage Script&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;3-home-lab-siem-detecting-brute-force--lateral-movement-with-wazuh&#34;&gt;3. Home Lab SIEM: Detecting Brute-Force &amp;amp; Lateral Movement with Wazuh&lt;/h3&gt;
+&lt;h3 id="3-home-lab-siem-detecting-brute-force--lateral-movement-with-wazuh"&gt;3. Home Lab SIEM: Detecting Brute-Force &amp;amp; Lateral Movement with Wazuh&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Blue Team Monitoring, Log Analysis, Threat Detection&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Overview:&lt;/strong&gt; Deployed an open-source Wazuh SIEM server on Ubuntu alongside Windows 10/11 endpoints with Sysmon to detect failed RDP/SMB logins and privilege escalation.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-  </channel>
-</rss>
+&lt;/ul&gt;</description></item></channel></rss>
