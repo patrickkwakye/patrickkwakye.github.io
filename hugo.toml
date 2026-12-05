@@ -1,4 +1,4 @@
-﻿baseURL = "\https://patrickkwakye.github.io/"
+﻿baseURL = "https://patrickkwakye.github.io/"
 languageCode = "en-us"
 title = "Patrick Kwakye | IT & Cybersecurity"
 theme = "PaperMod"
@@ -22,11 +22,11 @@ theme = "PaperMod"
 
   [[params.socialIcons]]
     name = "linkedin"
-    url = "\https://linkedin.comin/patrickkwakye"
+    url = "https://linkedin.com"
 
   [[params.socialIcons]]
     name = "github"
-    url = "\https://github.compatrickkwakye"
+    url = "https://github.com"
 
   [[params.socialIcons]]
     name = "email"
