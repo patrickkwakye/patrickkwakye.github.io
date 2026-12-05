@@ -68,6 +68,6 @@ However, AI agents also have unique blind spots. Because ARTEX relies on LLMs to
 To defend against machine-speed reconnaissance and credential spraying:
 1. **Enforce Phishing-Resistant MFA & Account Lockouts:** Block high-velocity password spraying (`3,000+ attempts/min`) with strict lockout thresholds and Conditional Access policies.
 2. **Isolate Management Interfaces:** Never expose RDP, SSH, firewalls, or RMM consoles directly to the public internet—place them behind VPNs or Zero-Trust network gateways.
-3. **Audit Endpoints Continuously:** Regularly verify local administrator accounts, firewall rules, and listening ports across your workstations. You can use my open-source PowerShell triage script on GitHub ([Windows-Endpoint-Triage](https://github.com)) for rapid baseline checks.
+3. **Audit Endpoints Continuously:** Regularly verify local administrator accounts, firewall rules, and listening ports across your workstations. You can use my open-source PowerShell triage script on GitHub ([Windows-Endpoint-Triage](https://github.compatrickkwakye/Windows-Endpoint-Triage)) for rapid baseline checks.
 
 As autonomous AI tools become standard in cyber warfare, survival will depend on fighting machine-speed attacks with zero-trust architectures, strict identity controls, and AI-driven automated defenses.
