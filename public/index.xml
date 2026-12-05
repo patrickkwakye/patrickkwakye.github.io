@@ -6,8 +6,15 @@
     <description>Recent content on Patrick Kwakye | IT &amp; Cybersecurity</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:30:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My 15-Second Windows Security &amp; Health Triage Script (PowerShell)</title>
+      <link>http://localhost:1313/posts/windows-security-triage-powershell/</link>
+      <pubDate>Sat, 05 Dec 2026 13:30:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/windows-security-triage-powershell/</guid>
+      <description>A lightweight PowerShell diagnostic and security triage script for IT Support and Blue Team engineers to audit local admins, Defender status, open ports, and patches in 15 seconds.</description>
+    </item>
     <item>
       <title>Securing Small Business Workgroups: Flaws, Gaps, and Hands-On Hardening</title>
       <link>http://localhost:1313/posts/securing-smb-workgroups/</link>
@@ -70,15 +77,17 @@
 &lt;li&gt;&lt;strong&gt;Overview:&lt;/strong&gt; Designed a repeatable security baseline for 5–15 seat small business Workgroups using PowerShell least-privilege scripts, SMB signing, and MikroTik VLAN firewall rules.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Read the Write-Up:&lt;/strong&gt; &lt;a href=&#34;http://localhost:1313/posts/securing-smb-workgroups/&#34;&gt;Securing Small Business Workgroups&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;2-home-lab-siem-detecting-brute-force--lateral-movement-with-wazuh&#34;&gt;2. Home Lab SIEM: Detecting Brute-Force &amp;amp; Lateral Movement with Wazuh&lt;/h3&gt;
+&lt;h3 id=&#34;2-automated-windows-security--health-triage-script-invoke-endpointtriageps1&#34;&gt;2. Automated Windows Security &amp;amp; Health Triage Script (Invoke-EndpointTriage.ps1)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; IT Operations, Incident Triage, PowerShell Scripting&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Overview:&lt;/strong&gt; Lightweight, zero-dependency PowerShell diagnostic tool auditing local Administrators membership, Windows Defender status, firewall profiles, BitLocker encryption, listening TCP ports, and recent patches in under 15 seconds.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Source Code:&lt;/strong&gt; &lt;a href=&#34;https://github.compatrickkwakye/Windows-Endpoint-Triage&#34;&gt;View on GitHub (https://github.compatrickkwakye/Windows-Endpoint-Triage)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Read the Write-Up:&lt;/strong&gt; &lt;a href=&#34;http://localhost:1313/posts/windows-security-triage-powershell/&#34;&gt;My 15-Second Windows Security &amp;amp; Health Triage Script&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;3-home-lab-siem-detecting-brute-force--lateral-movement-with-wazuh&#34;&gt;3. Home Lab SIEM: Detecting Brute-Force &amp;amp; Lateral Movement with Wazuh&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Blue Team Monitoring, Log Analysis, Threat Detection&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Overview:&lt;/strong&gt; Deployed an open-source Wazuh SIEM server on Ubuntu alongside Windows 10/11 endpoints with Sysmon to detect failed RDP/SMB logins and privilege escalation.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&#34;3-automated-windows-support--diagnostics-toolkit&#34;&gt;3. Automated Windows Support &amp;amp; Diagnostics Toolkit&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; IT Operations, PowerShell Scripting&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Overview:&lt;/strong&gt; Lightweight PowerShell diagnostic script checking disk health, pending security patches, active listeners, firewall profiles, and local administrator membership.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>

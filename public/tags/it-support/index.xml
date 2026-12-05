@@ -6,8 +6,15 @@
     <description>Recent content in IT Support on Patrick Kwakye | IT &amp; Cybersecurity</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:30:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/it-support/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My 15-Second Windows Security &amp; Health Triage Script (PowerShell)</title>
+      <link>http://localhost:1313/posts/windows-security-triage-powershell/</link>
+      <pubDate>Sat, 05 Dec 2026 13:30:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/windows-security-triage-powershell/</guid>
+      <description>A lightweight PowerShell diagnostic and security triage script for IT Support and Blue Team engineers to audit local admins, Defender status, open ports, and patches in 15 seconds.</description>
+    </item>
     <item>
       <title>Securing Small Business Workgroups: Flaws, Gaps, and Hands-On Hardening</title>
       <link>http://localhost:1313/posts/securing-smb-workgroups/</link>

@@ -6,8 +6,15 @@
     <description>Recent content in Categories on Patrick Kwakye | IT &amp; Cybersecurity</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:30:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>IT Operations &amp; Scripting</title>
+      <link>http://localhost:1313/categories/it-operations--scripting/</link>
+      <pubDate>Sat, 05 Dec 2026 13:30:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/it-operations--scripting/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Blue Team &amp; Hardening</title>
       <link>http://localhost:1313/categories/blue-team--hardening/</link>
