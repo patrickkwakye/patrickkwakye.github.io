@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>SMB Security on Patrick Kwakye | IT &amp; Cybersecurity</title>
+    <link>http://localhost:1313/tags/smb-security/</link>
+    <description>Recent content in SMB Security on Patrick Kwakye | IT &amp; Cybersecurity</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/smb-security/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Securing Small Business Workgroups: Flaws, Gaps, and Hands-On Hardening</title>
+      <link>http://localhost:1313/posts/securing-smb-workgroups/</link>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/securing-smb-workgroups/</guid>
+      <description>An IT Support and Cybersecurity breakdown of why Windows Workgroups expose small businesses to ransomware and lateral movement—plus practical PowerShell and network hardening steps.</description>
+    </item>
+  </channel>
+</rss>
