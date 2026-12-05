@@ -13,6 +13,22 @@ theme = "PaperMod"
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
 
+  [params.homeInfoParams]
+    Title = "Hi, I'm Patrick Kwakye 👋"
+    Content = "IT Support Specialist & Cybersecurity Practitioner based in Kumasi, Ghana. I write practical guides on Windows/network hardening, security home labs, and defending businesses & everyday users against modern cyber threats."
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://linkedin.comin/patrickkwakye"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.compatrickkwakye"
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "/contact/"
+
 [menu]
   [[menu.main]]
     identifier = "posts"
