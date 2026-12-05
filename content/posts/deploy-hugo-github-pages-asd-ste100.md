@@ -8,6 +8,10 @@ tags: ["Technical Writing", "ASD-STE100", "Hugo", "GitHub Pages", "Documentation
 categories: ["Documentation & Guides"]
 ---
 
+> **📥 Download the Full Printable SOP:** [Download Hugo-GitHub-Pages-Deployment-Guide-ASD-STE100.docx](/files/Hugo-GitHub-Pages-Deployment-Guide-ASD-STE100.docx)
+
+---
+
 ## 1. Purpose and Scope
 This procedure gives step-by-step instructions to install Hugo, create a local blog website, and publish the website to GitHub Pages on a Microsoft Windows computer. Follow these steps in the exact sequence to prevent path errors, Git identity errors, and submodule failures.
 
